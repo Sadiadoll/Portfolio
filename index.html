@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadia Sheikh — Frontend Developer</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand logo-text" href="#hero">
+        <span class="logo-s">S</span><span class="logo-a">A</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="#footer">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <canvas id="three-canvas"></canvas>
+    <div class="hero-content container">
+      <p class="hero-tag" data-gsap="fade-up">Frontend Developer</p>
+      <h1 class="hero-name" data-gsap="fade-up">
+        <span class="name-line">Sadia</span>
+        <span class="name-line accent-line">Sheikh</span>
+      </h1>
+      <p class="hero-sub" data-gsap="fade-up">Crafting beautiful, interactive experiences for the web — one pixel at a time.</p>
+      <div class="hero-btns" data-gsap="fade-up">
+        <a href="#projects" class="btn btn-primary-custom">View My Work</a>
+        <a href="#about" class="btn btn-outline-custom">About Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <div class="about-img-wrap gsap-reveal-left">
+            <div class="about-img-blob"></div>
+            <div class="about-img-inner">
+              <div class="about-initials">SA</div>
+              <div class="floating-badge badge-html">HTML5</div>
+              <div class="floating-badge badge-css">CSS3</div>
+              <div class="floating-badge badge-js">JS</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="gsap-reveal-right">
+            <p class="section-label">About Me</p>
+            <h2 class="section-title">Passionate about <span class="accent">pixels</span> &amp; code.</h2>
+            <p class="about-text">Hi! I'm <strong>Sadia Sheikh</strong>, a beginner frontend developer with a love for creating clean, visually compelling web experiences. I'm on a journey to master the art of the web — from crafting semantic HTML structures to animating elements that feel alive.</p>
+            <p class="about-text">I believe the best interfaces are those that feel intuitive and delightful. When I'm not coding, I'm exploring design inspiration, experimenting with new CSS techniques, or sketching out my next project idea.</p>
+            <div class="about-stats row g-3 mt-3">
+              <div class="col-4"><div class="stat-card"><span class="stat-num">10+</span><span class="stat-label">Projects</span></div></div>
+              <div class="col-4"><div class="stat-card"><span class="stat-num">6+</span><span class="stat-label">Months Learning</span></div></div>
+              <div class="col-4"><div class="stat-card"><span class="stat-num">∞</span><span class="stat-label">Curiosity</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section-pad skills-section">
+    <div class="container">
+      <div class="text-center mb-5 gsap-reveal-up">
+        <p class="section-label">What I Know</p>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="skill-card gsap-reveal-up" data-delay="0">
+            <div class="skill-icon"><i class="bi bi-filetype-html"></i></div>
+            <h4>HTML5</h4>
+            <p>Semantic markup, accessibility standards, and well-structured document hierarchies.</p>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="80%"></div></div>
+            <span class="skill-percent">80%</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="skill-card gsap-reveal-up" data-delay="0.1">
+            <div class="skill-icon"><i class="bi bi-filetype-css"></i></div>
+            <h4>CSS3</h4>
+            <p>Flexbox, Grid, animations, responsive design, and custom properties.</p>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="75%"></div></div>
+            <span class="skill-percent">75%</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="skill-card gsap-reveal-up" data-delay="0.2">
+            <div class="skill-icon"><i class="bi bi-filetype-js"></i></div>
+            <h4>JavaScript</h4>
+            <p>DOM manipulation, ES6+, async/await, and interactive logic building.</p>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="65%"></div></div>
+            <span class="skill-percent">65%</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="skill-card gsap-reveal-up" data-delay="0.3">
+            <div class="skill-icon"><i class="bi bi-bootstrap"></i></div>
+            <h4>Bootstrap</h4>
+            <p>Rapid UI development using Bootstrap's grid system and component library.</p>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="70%"></div></div>
+            <span class="skill-percent">70%</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="skill-card gsap-reveal-up" data-delay="0.4">
+            <div class="skill-icon"><i class="bi bi-box"></i></div>
+            <h4>Three.js</h4>
+            <p>3D graphics and WebGL-powered visual experiences in the browser.</p>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="45%"></div></div>
+            <span class="skill-percent">45%</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="skill-card gsap-reveal-up" data-delay="0.5">
+            <div class="skill-icon"><i class="bi bi-bezier2"></i></div>
+            <h4>GSAP</h4>
+            <p>High-performance animations, timelines, and scroll-driven interactions.</p>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="50%"></div></div>
+            <span class="skill-percent">50%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5 gsap-reveal-up">
+        <p class="section-label">My Work</p>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card gsap-reveal-up" data-delay="0">
+            <div class="project-top" style="--clr:#e8a87c">
+              <div class="project-icon">🛍️</div>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            </div>
+            <div class="project-body">
+              <h4>ShopEase UI</h4>
+              <p>A responsive e-commerce product listing page with cart interactions, filters, and smooth hover states.</p>
+              <div class="project-links">
+                <a href="#" class="proj-link"><i class="bi bi-globe"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card gsap-reveal-up" data-delay="0.1">
+            <div class="project-top" style="--clr:#82c9b0">
+              <div class="project-icon">🌤️</div>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>API</span></div>
+            </div>
+            <div class="project-body">
+              <h4>WeatherNow</h4>
+              <p>A weather dashboard that fetches real-time data from an API and displays it with animated weather icons.</p>
+              <div class="project-links">
+                <a href="#" class="proj-link"><i class="bi bi-globe"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card gsap-reveal-up" data-delay="0.2">
+            <div class="project-top" style="--clr:#a78bfa">
+              <div class="project-icon">✅</div>
+              <div class="project-tags"><span>JS</span><span>LocalStorage</span></div>
+            </div>
+            <div class="project-body">
+              <h4>TaskFlow</h4>
+              <p>A minimal to-do app with drag-and-drop reordering, local storage persistence, and smooth transitions.</p>
+              <div class="project-links">
+                <a href="#" class="proj-link"><i class="bi bi-globe"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card gsap-reveal-up" data-delay="0.3">
+            <div class="project-top" style="--clr:#f472b6">
+              <div class="project-icon">🎨</div>
+              <div class="project-tags"><span>CSS</span><span>GSAP</span></div>
+            </div>
+            <div class="project-body">
+              <h4>Palette Studio</h4>
+              <p>An interactive color palette generator with GSAP-powered transitions and copy-to-clipboard functionality.</p>
+              <div class="project-links">
+                <a href="#" class="proj-link"><i class="bi bi-globe"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card gsap-reveal-up" data-delay="0.4">
+            <div class="project-top" style="--clr:#38bdf8">
+              <div class="project-icon">📖</div>
+              <div class="project-tags"><span>Bootstrap</span><span>JS</span></div>
+            </div>
+            <div class="project-body">
+              <h4>BlogSpace</h4>
+              <p>A clean blog template with pagination, dark/light mode toggle, and responsive card layouts.</p>
+              <div class="project-links">
+                <a href="#" class="proj-link"><i class="bi bi-globe"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card gsap-reveal-up" data-delay="0.5">
+            <div class="project-top" style="--clr:#fb923c">
+              <div class="project-icon">🌐</div>
+              <div class="project-tags"><span>Three.js</span><span>GSAP</span></div>
+            </div>
+            <div class="project-body">
+              <h4>3D Landing Page</h4>
+              <p>An experimental landing page with a Three.js particle scene and GSAP scroll-driven reveal animations.</p>
+              <div class="project-links">
+                <a href="#" class="proj-link"><i class="bi bi-globe"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="footer-3d-wrap"><canvas id="footer-canvas"></canvas></div>
+    <div class="container footer-content">
+      <div class="footer-logo gsap-reveal-up">
+        <span class="logo-s">S</span><span class="logo-a">A</span>
+      </div>
+      <h3 class="footer-title gsap-reveal-up">Let's Build Something <span class="accent">Together.</span></h3>
+      <p class="footer-sub gsap-reveal-up">Open to opportunities, collaborations, and creative conversations.</p>
+      <div class="footer-socials gsap-reveal-up">
+        <a href="#" class="social-btn" title="GitHub"><i class="bi bi-github"></i></a>
+        <a href="#" class="social-btn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="social-btn" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="mailto:sadia@example.com" class="social-btn" title="Email"><i class="bi bi-envelope"></i></a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Sadia Sheikh. Crafted with <span class="accent">♥</span> and lots of coffee.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
